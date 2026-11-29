@@ -334,7 +334,7 @@ function App() {
               <span className="food-kicker">ABHI'S TOP PICK</span>
               <h2 id="food-title">My favourite <span>food.</span></h2>
               <div className="food-name">Atya's Sandwich <span aria-hidden="true">♡</span></div>
-              <p>My absolute favourite sandwich — the perfect fuel for any galaxy-sized adventure!</p>
+              <p>Made with love by Atya, and loved by me to the very last bite. The yummiest fuel in the whole galaxy!</p>
               <div className="food-stamp"><span>100%</span><small>GALAXY<br />APPROVED</small></div>
             </div>
             <div className="food-visual">
